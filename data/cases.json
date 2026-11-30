@@ -1016,5 +1016,31 @@
       "revenue_basis": null
     },
     "flags": []
+  },
+  {
+    "id": "axiom-math",
+    "rev": 1,
+    "origin": "discovered",
+    "name": "Axiom Math",
+    "light": "🟡",
+    "facts": [
+      {
+        "text": "Según neuronfeed.com: «AI mathematician that generates and proves new mathematical knowledge»",
+        "source_url": "https://neuronfeed.com/funded/series-a/2026",
+        "label": "neuronfeed.com",
+        "anchors": []
+      }
+    ],
+    "live": false,
+    "category": "IA para matemáticas y pruebas",
+    "ai_role": "ai_product",
+    "evidence_level": 1,
+    "launched": null,
+    "ended": null,
+    "metrics": {
+      "revenue_usd_annual": null,
+      "revenue_basis": null
+    },
+    "flags": []
   }
 ]

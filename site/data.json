@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27 08:37 UTC",
-  "ranking_date": "2026-11-27",
+  "generated_at": "2026-11-30 08:39 UTC",
+  "ranking_date": "2026-11-30",
   "repo_url": "https://github.com/gonzalodiascenzi/seedproof",
   "podium_size": 3,
   "repechaje_size": 7,
@@ -1490,7 +1490,7 @@
         ]
       },
       "check": {
-        "checked_at": "2026-10-30",
+        "checked_at": "2026-11-30",
         "domains": [
           "startus-insights.com"
         ],
@@ -1863,6 +1863,59 @@
           "text": "Según topstartups.io: «Building mathematical superintelligence Artificial Intelligence»",
           "source_url": "https://topstartups.io/?industries=Artificial+Intelligence",
           "label": "topstartups.io"
+        }
+      ],
+      "ficha_url": null
+    },
+    {
+      "id": "axiom-math",
+      "name": "Axiom Math",
+      "light": "yellow",
+      "category": "IA para matemáticas y pruebas",
+      "ai_role": "ai_product",
+      "evidence_level": 1,
+      "launched": null,
+      "ended": null,
+      "metrics": {
+        "revenue_usd_annual": null,
+        "revenue_basis": null
+      },
+      "flags": [],
+      "status": "unconfirmed",
+      "rank": null,
+      "zone": null,
+      "score": {
+        "total": 10.0,
+        "evidence": 10,
+        "traction": 0.0,
+        "age": 0,
+        "light": 0,
+        "flags": 0,
+        "automation": 0,
+        "age_months": null,
+        "missing": [
+          "antigüedad",
+          "ingresos",
+          "automatización: cobro automático, entrega automática, vendible por WhatsApp, operable desde Argentina"
+        ]
+      },
+      "check": {
+        "checked_at": "2026-11-30",
+        "domains": [
+          "neuronfeed.com"
+        ],
+        "evidence": [
+          {
+            "url": "https://neuronfeed.com/funded/series-a/2026",
+            "quote": "AI mathematician that generates and proves new mathematical knowledge"
+          }
+        ]
+      },
+      "facts": [
+        {
+          "text": "Según neuronfeed.com: «AI mathematician that generates and proves new mathematical knowledge»",
+          "source_url": "https://neuronfeed.com/funded/series-a/2026",
+          "label": "neuronfeed.com"
         }
       ],
       "ficha_url": null
@@ -2421,12 +2474,32 @@
         "suki": 9,
         "suno": 10
       }
+    },
+    {
+      "date": "2026-11-30",
+      "podium": [
+        "lovable",
+        "decagon",
+        "glean"
+      ],
+      "ranks": {
+        "lovable": 1,
+        "decagon": 2,
+        "glean": 3,
+        "h-company": 4,
+        "meow": 5,
+        "notte": 6,
+        "regal-ai": 7,
+        "sierra-ai": 8,
+        "suki": 9,
+        "suno": 10
+      }
     }
   ],
   "validation": {
-    "last_run_at": "2026-11-27",
-    "total": 41,
-    "up": 36,
+    "last_run_at": "2026-11-30",
+    "total": 42,
+    "up": 37,
     "down": 1,
     "blocked": 4
   }

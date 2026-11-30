@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-11-27",
+  "last_run_at": "2026-11-30",
   "sources": {
     "https://404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont": {
       "status": "up"
@@ -40,12 +40,15 @@
     "https://runtimewire.com/article/polsia-30m-raise-ben-cera-solo-ai-agents": {
       "status": "up"
     },
+    "https://sierra.ai/blog/agents-as-a-service": {
+      "status": "up"
+    },
     "https://suno.com/about": {
       "status": "up"
     },
     "https://supabase.com/customers/chatbase": {
       "status": "up",
-      "hash": "aa8445de3a96fc9e62a34877ef17b338078ec1bc098f0ce7a10fa2c521242b02"
+      "hash": "8a6fae09dd8a112f3a953c217d2c4add829f0fb85ea9fd7f0a0ea4bd2c8efa77"
     },
     "https://techcrunch.com/2025/06/18/six-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash": {
       "status": "up"

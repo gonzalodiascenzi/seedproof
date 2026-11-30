@@ -293,7 +293,7 @@
   "synthesia": {
     "status": "unconfirmed",
     "rev": 1,
-    "checked_at": "2026-10-30",
+    "checked_at": "2026-11-30",
     "model_verdict": "confirmed",
     "domains": [
       "startus-insights.com"
@@ -546,6 +546,22 @@
       {
         "url": "https://myaskai.com/blog/sierra-ai-complete-guide-2026",
         "quote": "Sierra AI builds autonomous AI agents for enterprise customer experience."
+      }
+    ],
+    "rejected_evidence": 2
+  },
+  "axiom-math": {
+    "status": "unconfirmed",
+    "rev": 1,
+    "checked_at": "2026-11-30",
+    "model_verdict": "confirmed",
+    "domains": [
+      "neuronfeed.com"
+    ],
+    "evidence": [
+      {
+        "url": "https://neuronfeed.com/funded/series-a/2026",
+        "quote": "AI mathematician that generates and proves new mathematical knowledge"
       }
     ],
     "rejected_evidence": 2
