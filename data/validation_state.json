@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-11-30",
+  "last_run_at": "2026-12-01",
   "sources": {
     "https://404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont": {
       "status": "up"
@@ -31,6 +31,9 @@
     "https://hcompany.ai/holo3.1": {
       "status": "up"
     },
+    "https://neuronfeed.com/funded/series-a/2026": {
+      "status": "up"
+    },
     "https://reflection.ai/blog/introducing-beam": {
       "status": "up"
     },
@@ -48,7 +51,7 @@
     },
     "https://supabase.com/customers/chatbase": {
       "status": "up",
-      "hash": "8a6fae09dd8a112f3a953c217d2c4add829f0fb85ea9fd7f0a0ea4bd2c8efa77"
+      "hash": "ed19628d44359f8521c486a86ecb7bb930c593d035874bb78f6ac56217caecb8"
     },
     "https://techcrunch.com/2025/06/18/six-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash": {
       "status": "up"
