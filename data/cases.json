@@ -1042,5 +1042,31 @@
       "revenue_basis": null
     },
     "flags": []
+  },
+  {
+    "id": "second-nature",
+    "rev": 1,
+    "origin": "discovered",
+    "name": "Second Nature",
+    "light": "🟡",
+    "facts": [
+      {
+        "text": "Según siliconangle.com: «Second Nature raises $22M for its AI sales training platform»",
+        "source_url": "https://siliconangle.com/2025/10/17/second-nature-raises-22m-ai-sales-training-platform/",
+        "label": "siliconangle.com",
+        "anchors": []
+      }
+    ],
+    "live": false,
+    "category": "Entrenamiento de ventas con IA",
+    "ai_role": "ai_product",
+    "evidence_level": 1,
+    "launched": null,
+    "ended": null,
+    "metrics": {
+      "revenue_usd_annual": null,
+      "revenue_basis": null
+    },
+    "flags": []
   }
 ]

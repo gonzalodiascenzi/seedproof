@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "order": [
     "lovable",
     "decagon",
@@ -47,7 +47,8 @@
     "cursor": "unconfirmed",
     "webai": "unconfirmed",
     "harmonic": "unconfirmed",
-    "axiom-math": "unconfirmed"
+    "axiom-math": "unconfirmed",
+    "second-nature": "unconfirmed"
   },
   "zones": {
     "lovable": "podio",

@@ -565,5 +565,21 @@
       }
     ],
     "rejected_evidence": 2
+  },
+  "second-nature": {
+    "status": "unconfirmed",
+    "rev": 1,
+    "checked_at": "2026-12-02",
+    "model_verdict": "confirmed",
+    "domains": [
+      "siliconangle.com"
+    ],
+    "evidence": [
+      {
+        "url": "https://siliconangle.com/2025/10/17/second-nature-raises-22m-ai-sales-training-platform/",
+        "quote": "Second Nature has developed an artificial intelligence platform that it says eases the workflow."
+      }
+    ],
+    "rejected_evidence": 2
   }
 }
