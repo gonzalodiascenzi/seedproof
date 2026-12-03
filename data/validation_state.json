@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-02",
+  "last_run_at": "2026-12-03",
   "sources": {
     "https://404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont": {
       "status": "up"
@@ -46,12 +46,15 @@
     "https://sierra.ai/blog/agents-as-a-service": {
       "status": "up"
     },
+    "https://siliconangle.com/2025/10/17/second-nature-raises-22m-ai-sales-training-platform/": {
+      "status": "up"
+    },
     "https://suno.com/about": {
       "status": "up"
     },
     "https://supabase.com/customers/chatbase": {
       "status": "up",
-      "hash": "ed19628d44359f8521c486a86ecb7bb930c593d035874bb78f6ac56217caecb8"
+      "hash": "cc54fbdeaf87e057dbaf60416b3f23a6798d5800de675c90a64439fb915697f9"
     },
     "https://techcrunch.com/2025/06/18/six-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash": {
       "status": "up"
@@ -100,7 +103,7 @@
       "status": "blocked"
     },
     "https://www.globenewswire.com/de/news-release/2026/08/04/3338018/0/en/Wix-Reports-Second-Quarter-2026-Results.html": {
-      "status": "up"
+      "status": "blocked"
     },
     "https://www.implicator.ai/medvi-got-an-fda-warning-before-the-times-called-it-a-1-8-billion-ai-story/": {
       "status": "up"

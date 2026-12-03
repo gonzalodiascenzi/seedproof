@@ -309,23 +309,28 @@
   "decagon": {
     "status": "confirmed",
     "rev": 1,
-    "checked_at": "2026-11-02",
+    "checked_at": "2026-12-03",
     "model_verdict": "confirmed",
     "domains": [
-      "sitegpt.ai",
+      "assembled.com",
+      "voiceflow.com",
       "zenml.io"
     ],
     "evidence": [
       {
         "url": "https://www.zenml.io/llmops-database/building-a-production-ai-agent-system-for-customer-support",
-        "quote": "Decagon is a Series B startup building AI agents specifically for customer support"
+        "quote": "Decagon has developed a comprehensive AI agent system for customer support"
       },
       {
-        "url": "https://sitegpt.ai/resources/decagon-review",
-        "quote": "Decagon is a conversational AI platform that builds and runs AI agents for customer service"
+        "url": "https://www.voiceflow.com/blog/decagon-ai",
+        "quote": "Decagon is a customer-experience AI company that builds, deploys, and operates AI agents"
+      },
+      {
+        "url": "https://www.assembled.com/page/decagon-ai",
+        "quote": "Decagon is an enterprise AI platform that automates customer support using large language models"
       }
     ],
-    "rejected_evidence": 2
+    "rejected_evidence": 1
   },
   "adept-ai": {
     "status": "unconfirmed",
