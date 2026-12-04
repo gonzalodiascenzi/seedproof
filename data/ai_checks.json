@@ -586,5 +586,26 @@
       }
     ],
     "rejected_evidence": 2
+  },
+  "aaru": {
+    "status": "confirmed",
+    "rev": 1,
+    "checked_at": "2026-12-04",
+    "model_verdict": "confirmed",
+    "domains": [
+      "moge.ai",
+      "techcrunch.com"
+    ],
+    "evidence": [
+      {
+        "url": "https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation/",
+        "quote": "Aaru, a startup that provides near-instant customer research by using AI to simulate user behavior"
+      },
+      {
+        "url": "https://moge.ai/product/aaru",
+        "quote": "Aaru is a predictive simulation platform that recreates entire populations using multi-agent technology"
+      }
+    ],
+    "rejected_evidence": 1
   }
 }

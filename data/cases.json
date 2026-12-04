@@ -1068,5 +1068,31 @@
       "revenue_basis": null
     },
     "flags": []
+  },
+  {
+    "id": "aaru",
+    "rev": 1,
+    "origin": "discovered",
+    "name": "Aaru",
+    "light": "🟡",
+    "facts": [
+      {
+        "text": "Según ai-market-watch.com: «Aaru (AI synthetic research) reached $1B headline valuation with Series A led by Redpoint»",
+        "source_url": "https://www.ai-market-watch.com/blog/2025-ai-startup-investment-trends",
+        "label": "ai-market-watch.com",
+        "anchors": []
+      }
+    ],
+    "live": false,
+    "category": "Investigación sintética con IA",
+    "ai_role": "ai_product",
+    "evidence_level": 1,
+    "launched": null,
+    "ended": null,
+    "metrics": {
+      "revenue_usd_annual": null,
+      "revenue_basis": null
+    },
+    "flags": []
   }
 ]

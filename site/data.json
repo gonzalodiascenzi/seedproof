@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 08:46 UTC",
-  "ranking_date": "2026-12-02",
+  "generated_at": "2026-12-04 08:37 UTC",
+  "ranking_date": "2026-12-04",
   "repo_url": "https://github.com/gonzalodiascenzi/seedproof",
   "podium_size": 3,
   "repechaje_size": 7,
@@ -68,6 +68,64 @@
       "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/12-lovable.md"
     },
     {
+      "id": "aaru",
+      "name": "Aaru",
+      "light": "yellow",
+      "category": "Investigación sintética con IA",
+      "ai_role": "ai_product",
+      "evidence_level": 1,
+      "launched": null,
+      "ended": null,
+      "metrics": {
+        "revenue_usd_annual": null,
+        "revenue_basis": null
+      },
+      "flags": [],
+      "status": "confirmed",
+      "rank": 2,
+      "zone": "podio",
+      "score": {
+        "total": 10.0,
+        "evidence": 10,
+        "traction": 0.0,
+        "age": 0,
+        "light": 0,
+        "flags": 0,
+        "automation": 0,
+        "age_months": null,
+        "missing": [
+          "antigüedad",
+          "ingresos",
+          "automatización: cobro automático, entrega automática, vendible por WhatsApp, operable desde Argentina"
+        ]
+      },
+      "check": {
+        "checked_at": "2026-12-04",
+        "domains": [
+          "moge.ai",
+          "techcrunch.com"
+        ],
+        "evidence": [
+          {
+            "url": "https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation/",
+            "quote": "Aaru, a startup that provides near-instant customer research by using AI to simulate user behavior"
+          },
+          {
+            "url": "https://moge.ai/product/aaru",
+            "quote": "Aaru is a predictive simulation platform that recreates entire populations using multi-agent technology"
+          }
+        ]
+      },
+      "facts": [
+        {
+          "text": "Según ai-market-watch.com: «Aaru (AI synthetic research) reached $1B headline valuation with Series A led by Redpoint»",
+          "source_url": "https://www.ai-market-watch.com/blog/2025-ai-startup-investment-trends",
+          "label": "ai-market-watch.com"
+        }
+      ],
+      "ficha_url": null
+    },
+    {
       "id": "decagon",
       "name": "Decagon",
       "light": "yellow",
@@ -82,7 +140,7 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 2,
+      "rank": 3,
       "zone": "podio",
       "score": {
         "total": 10.0,
@@ -145,8 +203,8 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 3,
-      "zone": "podio",
+      "rank": 4,
+      "zone": "repechaje",
       "score": {
         "total": 10.0,
         "evidence": 10,
@@ -203,7 +261,7 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 4,
+      "rank": 5,
       "zone": "repechaje",
       "score": {
         "total": 10.0,
@@ -266,7 +324,7 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 5,
+      "rank": 6,
       "zone": "repechaje",
       "score": {
         "total": 10.0,
@@ -329,7 +387,7 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 6,
+      "rank": 7,
       "zone": "repechaje",
       "score": {
         "total": 10.0,
@@ -392,7 +450,7 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 7,
+      "rank": 8,
       "zone": "repechaje",
       "score": {
         "total": 10.0,
@@ -455,7 +513,7 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 8,
+      "rank": 9,
       "zone": "repechaje",
       "score": {
         "total": 10.0,
@@ -513,7 +571,7 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 9,
+      "rank": 10,
       "zone": "repechaje",
       "score": {
         "total": 10.0,
@@ -571,8 +629,8 @@
       },
       "flags": [],
       "status": "confirmed",
-      "rank": 10,
-      "zone": "repechaje",
+      "rank": 11,
+      "zone": "banca",
       "score": {
         "total": 10.0,
         "evidence": 10,
@@ -2046,6 +2104,15 @@
     },
     {
       "dimension": "categoría",
+      "group": "Investigación sintética con IA",
+      "n": 1,
+      "green": 0,
+      "yellow": 1,
+      "red": 0,
+      "verdict": "sin muestra suficiente (mínimo 5)"
+    },
+    {
+      "dimension": "categoría",
       "group": "Modelos de IA para automatización de computadoras",
       "n": 1,
       "green": 0,
@@ -2074,9 +2141,9 @@
     {
       "dimension": "rol de la IA",
       "group": "ai_product",
-      "n": 10,
+      "n": 11,
       "green": 0,
-      "yellow": 10,
+      "yellow": 11,
       "red": 0,
       "verdict": "mixto"
     }
@@ -2571,6 +2638,27 @@
         "sierra-ai": 8,
         "suki": 9,
         "suno": 10
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "podium": [
+        "lovable",
+        "aaru",
+        "decagon"
+      ],
+      "ranks": {
+        "lovable": 1,
+        "aaru": 2,
+        "decagon": 3,
+        "glean": 4,
+        "h-company": 5,
+        "meow": 6,
+        "notte": 7,
+        "regal-ai": 8,
+        "sierra-ai": 9,
+        "suki": 10,
+        "suno": 11
       }
     }
   ],

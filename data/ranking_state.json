@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "order": [
     "lovable",
+    "aaru",
     "decagon",
     "glean",
     "h-company",
@@ -14,6 +15,7 @@
   ],
   "status": {
     "lovable": "confirmed",
+    "aaru": "confirmed",
     "decagon": "confirmed",
     "glean": "confirmed",
     "h-company": "confirmed",
@@ -52,14 +54,15 @@
   },
   "zones": {
     "lovable": "podio",
+    "aaru": "podio",
     "decagon": "podio",
-    "glean": "podio",
+    "glean": "repechaje",
     "h-company": "repechaje",
     "meow": "repechaje",
     "notte": "repechaje",
     "regal-ai": "repechaje",
     "sierra-ai": "repechaje",
     "suki": "repechaje",
-    "suno": "repechaje"
+    "suno": "banca"
   }
 }
