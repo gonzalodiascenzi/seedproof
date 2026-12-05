@@ -1094,5 +1094,31 @@
       "revenue_basis": null
     },
     "flags": []
+  },
+  {
+    "id": "discovery-loop",
+    "rev": 1,
+    "origin": "discovered",
+    "name": "Discovery Loop",
+    "light": "🟡",
+    "facts": [
+      {
+        "text": "Según eoto.tech: «The artificial intelligence startup founded by former Google chief scientist Jeff Dean»",
+        "source_url": "https://eoto.tech/jeff-dean-s-discovery-loop-raises-1-2-billion-seed-round",
+        "label": "eoto.tech",
+        "anchors": []
+      }
+    ],
+    "live": false,
+    "category": "Investigación científica con IA",
+    "ai_role": "ai_product",
+    "evidence_level": 1,
+    "launched": null,
+    "ended": null,
+    "metrics": {
+      "revenue_usd_annual": null,
+      "revenue_basis": null
+    },
+    "flags": []
   }
 ]

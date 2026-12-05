@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 08:37 UTC",
-  "ranking_date": "2026-12-04",
+  "generated_at": "2026-12-05 08:36 UTC",
+  "ranking_date": "2026-12-05",
   "repo_url": "https://github.com/gonzalodiascenzi/seedproof",
   "podium_size": 3,
   "repechaje_size": 7,
@@ -1606,14 +1606,14 @@
         ]
       },
       "check": {
-        "checked_at": "2026-11-04",
+        "checked_at": "2026-12-05",
         "domains": [
-          "choppingblock.ai"
+          "techcrunch.com"
         ],
         "evidence": [
           {
-            "url": "https://www.choppingblock.ai/companies/adept-ai",
-            "quote": "Adept's ACT-1 technology actually learns to navigate software interfaces, click buttons, and complete complex tasks."
+            "url": "https://techcrunch.com/?p=2304039",
+            "quote": "Adept aims to build AI that can automate any software process"
           }
         ]
       },
@@ -2032,6 +2032,59 @@
           "text": "Según siliconangle.com: «Second Nature raises $22M for its AI sales training platform»",
           "source_url": "https://siliconangle.com/2025/10/17/second-nature-raises-22m-ai-sales-training-platform/",
           "label": "siliconangle.com"
+        }
+      ],
+      "ficha_url": null
+    },
+    {
+      "id": "discovery-loop",
+      "name": "Discovery Loop",
+      "light": "yellow",
+      "category": "Investigación científica con IA",
+      "ai_role": "ai_product",
+      "evidence_level": 1,
+      "launched": null,
+      "ended": null,
+      "metrics": {
+        "revenue_usd_annual": null,
+        "revenue_basis": null
+      },
+      "flags": [],
+      "status": "unconfirmed",
+      "rank": null,
+      "zone": null,
+      "score": {
+        "total": 10.0,
+        "evidence": 10,
+        "traction": 0.0,
+        "age": 0,
+        "light": 0,
+        "flags": 0,
+        "automation": 0,
+        "age_months": null,
+        "missing": [
+          "antigüedad",
+          "ingresos",
+          "automatización: cobro automático, entrega automática, vendible por WhatsApp, operable desde Argentina"
+        ]
+      },
+      "check": {
+        "checked_at": "2026-12-05",
+        "domains": [
+          "thenextweb.com"
+        ],
+        "evidence": [
+          {
+            "url": "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+            "quote": "It builds AI agents that run and learn from experiments"
+          }
+        ]
+      },
+      "facts": [
+        {
+          "text": "Según eoto.tech: «The artificial intelligence startup founded by former Google chief scientist Jeff Dean»",
+          "source_url": "https://eoto.tech/jeff-dean-s-discovery-loop-raises-1-2-billion-seed-round",
+          "label": "eoto.tech"
         }
       ],
       "ficha_url": null
@@ -2660,13 +2713,34 @@
         "suki": 10,
         "suno": 11
       }
+    },
+    {
+      "date": "2026-12-05",
+      "podium": [
+        "lovable",
+        "aaru",
+        "decagon"
+      ],
+      "ranks": {
+        "lovable": 1,
+        "aaru": 2,
+        "decagon": 3,
+        "glean": 4,
+        "h-company": 5,
+        "meow": 6,
+        "notte": 7,
+        "regal-ai": 8,
+        "sierra-ai": 9,
+        "suki": 10,
+        "suno": 11
+      }
     }
   ],
   "validation": {
-    "last_run_at": "2026-12-03",
-    "total": 44,
-    "up": 39,
+    "last_run_at": "2026-12-05",
+    "total": 45,
+    "up": 41,
     "down": 1,
-    "blocked": 4
+    "blocked": 3
   }
 }

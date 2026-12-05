@@ -335,15 +335,15 @@
   "adept-ai": {
     "status": "unconfirmed",
     "rev": 1,
-    "checked_at": "2026-11-04",
+    "checked_at": "2026-12-05",
     "model_verdict": "confirmed",
     "domains": [
-      "choppingblock.ai"
+      "techcrunch.com"
     ],
     "evidence": [
       {
-        "url": "https://www.choppingblock.ai/companies/adept-ai",
-        "quote": "Adept's ACT-1 technology actually learns to navigate software interfaces, click buttons, and complete complex tasks."
+        "url": "https://techcrunch.com/?p=2304039",
+        "quote": "Adept aims to build AI that can automate any software process"
       }
     ],
     "rejected_evidence": 3
@@ -607,5 +607,21 @@
       }
     ],
     "rejected_evidence": 1
+  },
+  "discovery-loop": {
+    "status": "unconfirmed",
+    "rev": 1,
+    "checked_at": "2026-12-05",
+    "model_verdict": "confirmed",
+    "domains": [
+      "thenextweb.com"
+    ],
+    "evidence": [
+      {
+        "url": "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+        "quote": "It builds AI agents that run and learn from experiments"
+      }
+    ],
+    "rejected_evidence": 2
   }
 }
