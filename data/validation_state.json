@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-05",
+  "last_run_at": "2026-12-06",
   "sources": {
     "https://404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont": {
       "status": "up"
@@ -20,6 +20,9 @@
       "status": "up"
     },
     "https://en.wikipedia.org/wiki/WebAI": {
+      "status": "up"
+    },
+    "https://eoto.tech/jeff-dean-s-discovery-loop-raises-1-2-billion-seed-round": {
       "status": "up"
     },
     "https://eu.36kr.com/en/p/3825813697565316": {
@@ -106,7 +109,7 @@
       "status": "blocked"
     },
     "https://www.globenewswire.com/de/news-release/2026/08/04/3338018/0/en/Wix-Reports-Second-Quarter-2026-Results.html": {
-      "status": "up"
+      "status": "blocked"
     },
     "https://www.implicator.ai/medvi-got-an-fda-warning-before-the-times-called-it-a-1-8-billion-ai-story/": {
       "status": "up"
