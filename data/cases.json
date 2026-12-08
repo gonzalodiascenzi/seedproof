@@ -1120,5 +1120,31 @@
       "revenue_basis": null
     },
     "flags": []
+  },
+  {
+    "id": "world-labs",
+    "rev": 1,
+    "origin": "discovered",
+    "name": "World Labs",
+    "light": "🟡",
+    "facts": [
+      {
+        "text": "Según startupsavant.com: «Founded In: 2024 Total Funding: $291 Million Latest Round: Series B, $230 Million»",
+        "source_url": "https://startupsavant.com/startups-to-watch/ai",
+        "label": "startupsavant.com",
+        "anchors": []
+      }
+    ],
+    "live": false,
+    "category": "Spatial intelligence and world models",
+    "ai_role": "ai_product",
+    "evidence_level": 1,
+    "launched": null,
+    "ended": null,
+    "metrics": {
+      "revenue_usd_annual": null,
+      "revenue_basis": null
+    },
+    "flags": []
   }
 ]

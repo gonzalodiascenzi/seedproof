@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 09:24 UTC",
-  "ranking_date": "2026-12-05",
+  "generated_at": "2026-12-08 08:36 UTC",
+  "ranking_date": "2026-12-08",
   "repo_url": "https://github.com/gonzalodiascenzi/seedproof",
   "podium_size": 3,
   "repechaje_size": 7,
@@ -2088,6 +2088,52 @@
         }
       ],
       "ficha_url": null
+    },
+    {
+      "id": "world-labs",
+      "name": "World Labs",
+      "light": "yellow",
+      "category": "Spatial intelligence and world models",
+      "ai_role": "ai_product",
+      "evidence_level": 1,
+      "launched": null,
+      "ended": null,
+      "metrics": {
+        "revenue_usd_annual": null,
+        "revenue_basis": null
+      },
+      "flags": [],
+      "status": "unconfirmed",
+      "rank": null,
+      "zone": null,
+      "score": {
+        "total": 10.0,
+        "evidence": 10,
+        "traction": 0.0,
+        "age": 0,
+        "light": 0,
+        "flags": 0,
+        "automation": 0,
+        "age_months": null,
+        "missing": [
+          "antigüedad",
+          "ingresos",
+          "automatización: cobro automático, entrega automática, vendible por WhatsApp, operable desde Argentina"
+        ]
+      },
+      "check": {
+        "checked_at": "2026-12-08",
+        "domains": [],
+        "evidence": []
+      },
+      "facts": [
+        {
+          "text": "Según startupsavant.com: «Founded In: 2024 Total Funding: $291 Million Latest Round: Series B, $230 Million»",
+          "source_url": "https://startupsavant.com/startups-to-watch/ai",
+          "label": "startupsavant.com"
+        }
+      ],
+      "ficha_url": null
     }
   ],
   "discarded": [],
@@ -2734,10 +2780,31 @@
         "suki": 10,
         "suno": 11
       }
+    },
+    {
+      "date": "2026-12-08",
+      "podium": [
+        "lovable",
+        "aaru",
+        "decagon"
+      ],
+      "ranks": {
+        "lovable": 1,
+        "aaru": 2,
+        "decagon": 3,
+        "glean": 4,
+        "h-company": 5,
+        "meow": 6,
+        "notte": 7,
+        "regal-ai": 8,
+        "sierra-ai": 9,
+        "suki": 10,
+        "suno": 11
+      }
     }
   ],
   "validation": {
-    "last_run_at": "2026-12-06",
+    "last_run_at": "2026-12-08",
     "total": 46,
     "up": 41,
     "down": 1,
