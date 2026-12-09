@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "order": [
     "lovable",
     "aaru",
@@ -52,7 +52,8 @@
     "axiom-math": "unconfirmed",
     "second-nature": "unconfirmed",
     "discovery-loop": "unconfirmed",
-    "world-labs": "unconfirmed"
+    "world-labs": "unconfirmed",
+    "airrived": "unconfirmed"
   },
   "zones": {
     "lovable": "podio",

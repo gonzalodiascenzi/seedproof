@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08 08:36 UTC",
-  "ranking_date": "2026-12-08",
+  "generated_at": "2026-12-09 08:41 UTC",
+  "ranking_date": "2026-12-09",
   "repo_url": "https://github.com/gonzalodiascenzi/seedproof",
   "podium_size": 3,
   "repechaje_size": 7,
@@ -2134,6 +2134,59 @@
         }
       ],
       "ficha_url": null
+    },
+    {
+      "id": "airrived",
+      "name": "Airrived",
+      "light": "yellow",
+      "category": "Plataforma agentic AI para ciberseguridad",
+      "ai_role": "ai_product",
+      "evidence_level": 1,
+      "launched": null,
+      "ended": null,
+      "metrics": {
+        "revenue_usd_annual": null,
+        "revenue_basis": null
+      },
+      "flags": [],
+      "status": "unconfirmed",
+      "rank": null,
+      "zone": null,
+      "score": {
+        "total": 10.0,
+        "evidence": 10,
+        "traction": 0.0,
+        "age": 0,
+        "light": 0,
+        "flags": 0,
+        "automation": 0,
+        "age_months": null,
+        "missing": [
+          "antigüedad",
+          "ingresos",
+          "automatización: cobro automático, entrega automática, vendible por WhatsApp, operable desde Argentina"
+        ]
+      },
+      "check": {
+        "checked_at": "2026-12-09",
+        "domains": [
+          "storagereview.com"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.storagereview.com/news/airrived-agentic-os-gartner-cool-vendor-agentic-ai-security",
+            "quote": "platform for building, orchestrating, and governing autonomous AI agents across cybersecurity"
+          }
+        ]
+      },
+      "facts": [
+        {
+          "text": "Según airrived.ai: «Airrived is the first agentic AI platform purpose-built for cybersecurity»",
+          "source_url": "https://airrived.ai/company/",
+          "label": "airrived.ai"
+        }
+      ],
+      "ficha_url": null
     }
   ],
   "discarded": [],
@@ -2801,12 +2854,33 @@
         "suki": 10,
         "suno": 11
       }
+    },
+    {
+      "date": "2026-12-09",
+      "podium": [
+        "lovable",
+        "aaru",
+        "decagon"
+      ],
+      "ranks": {
+        "lovable": 1,
+        "aaru": 2,
+        "decagon": 3,
+        "glean": 4,
+        "h-company": 5,
+        "meow": 6,
+        "notte": 7,
+        "regal-ai": 8,
+        "sierra-ai": 9,
+        "suki": 10,
+        "suno": 11
+      }
     }
   ],
   "validation": {
-    "last_run_at": "2026-12-08",
-    "total": 46,
-    "up": 41,
+    "last_run_at": "2026-12-09",
+    "total": 47,
+    "up": 42,
     "down": 1,
     "blocked": 4
   }

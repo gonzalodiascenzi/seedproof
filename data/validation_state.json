@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-08",
+  "last_run_at": "2026-12-09",
   "sources": {
     "https://404media.co/this-game-created-by-ai-vibe-coding-makes-50-000-a-month-yours-probably-wont": {
       "status": "up"
@@ -52,12 +52,15 @@
     "https://siliconangle.com/2025/10/17/second-nature-raises-22m-ai-sales-training-platform/": {
       "status": "up"
     },
+    "https://startupsavant.com/startups-to-watch/ai": {
+      "status": "up"
+    },
     "https://suno.com/about": {
       "status": "up"
     },
     "https://supabase.com/customers/chatbase": {
       "status": "up",
-      "hash": "90f1c03791157d139651e176a8ef1dea5bed49274bd8a2980379816de957d396"
+      "hash": "db37b3ef426b2e2e52b86228e19c7da2ce5e65dac708f4a04f7615274b56346d"
     },
     "https://techcrunch.com/2025/06/18/six-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash": {
       "status": "up"

@@ -1146,5 +1146,31 @@
       "revenue_basis": null
     },
     "flags": []
+  },
+  {
+    "id": "airrived",
+    "rev": 1,
+    "origin": "discovered",
+    "name": "Airrived",
+    "light": "🟡",
+    "facts": [
+      {
+        "text": "Según airrived.ai: «Airrived is the first agentic AI platform purpose-built for cybersecurity»",
+        "source_url": "https://airrived.ai/company/",
+        "label": "airrived.ai",
+        "anchors": []
+      }
+    ],
+    "live": false,
+    "category": "Plataforma agentic AI para ciberseguridad",
+    "ai_role": "ai_product",
+    "evidence_level": 1,
+    "launched": null,
+    "ended": null,
+    "metrics": {
+      "revenue_usd_annual": null,
+      "revenue_basis": null
+    },
+    "flags": []
   }
 ]

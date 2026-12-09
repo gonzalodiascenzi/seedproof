@@ -632,5 +632,21 @@
     "domains": [],
     "evidence": [],
     "rejected_evidence": 3
+  },
+  "airrived": {
+    "status": "unconfirmed",
+    "rev": 1,
+    "checked_at": "2026-12-09",
+    "model_verdict": "confirmed",
+    "domains": [
+      "storagereview.com"
+    ],
+    "evidence": [
+      {
+        "url": "https://www.storagereview.com/news/airrived-agentic-os-gartner-cool-vendor-agentic-ai-security",
+        "quote": "platform for building, orchestrating, and governing autonomous AI agents across cybersecurity"
+      }
+    ],
+    "rejected_evidence": 2
   }
 }
