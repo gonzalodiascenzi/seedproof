@@ -23,6 +23,10 @@ BANNED_WORDS = [
     "fraude", "farsa", "humo",
 ]
 
+class AnthropicAuthError(RuntimeError):
+    """La API rechazó la key (401/403): reintentar o seguir con otros casos no sirve."""
+
+
 USER_AGENT = "seedproof-bot/1.0 (+https://github.com/gonzalodiascenzi/seedproof)"
 
 
@@ -76,6 +80,12 @@ def call_anthropic(system_prompt, user_payload, model, api_key, tools=None, max_
     except urllib.error.HTTPError as e:
         # el cuerpo del error de la API explica el 400 (nunca incluye la key)
         detail = e.read().decode("utf-8", "replace")[:400]
+        if e.code in (401, 403):
+            raise AnthropicAuthError(
+                f"HTTP {e.code}: la API de Anthropic rechazó ANTHROPIC_API_KEY "
+                "(vencida, revocada o de otra organización). Generá una key nueva en "
+                f"console.anthropic.com y actualizá el secret del repo. Detalle: {detail}"
+            ) from None
         raise RuntimeError(f"HTTP {e.code}: {detail}") from None
 
 
